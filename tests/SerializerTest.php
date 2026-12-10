@@ -114,12 +114,12 @@ class SerializerTest extends TestCase
                 'zipcode' => '131313',
                 'city' => 'Springfield',
             ]),
-            new UserWithAddressIdentifier('123e4567-e89b-12d3-a456-426614174000')
+            new UserWithAddressIdentifier('123e4567-e89b-42d3-a456-426614174000')
         );
         yield 'entity' => [
             $entity,
             [
-                'id' => '123e4567-e89b-12d3-a456-426614174000',
+                'id' => '123e4567-e89b-42d3-a456-426614174000',
                 'address' => [
                     'street' => 'Evergreen Terrace',
                     'streetNumber' => 742,
